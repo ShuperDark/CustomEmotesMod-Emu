@@ -1,0 +1,15 @@
+{
+  "//": "The mod's emotes. piece_id: a UUID of your own for each emote (keep it: the profile refers to it). anim: a Unity humanoid clip (.anim, text), sound: .ogg / .mp3 / .wav (optional), thumbnail_time: the moment of the clip drawn as its picture (seconds). replaces: the built-in emote whose emote slot it takes (wave, clap, point or follow_me; each at most once).",
+  "emotes": [
+    {
+      "id": "inmu_king",
+      "piece_id": "4f3d2c26-1324-43d0-9457-339d4ebe8396",
+      "name_ja": "INMU KING",
+      "name_en": "INMU KING",
+      "anim": "INMU_KING/INMU KING.anim",
+      "sound": "INMU_KING/INMU KING YAJU-MC.ogg",
+      "thumbnail_time": 0.5,
+      "replaces": "wave"
+    }
+  ]
+}
